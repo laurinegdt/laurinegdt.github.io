@@ -5,47 +5,64 @@
     <meta charset="UTF-8" />
     <title>Laurine Gigandet</title>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <!-- go up one level to find style.css -->
     <link rel="stylesheet" href="../style.css" />
 </head>
 
 <body class="project-page">
     <header class="top-nav">
-        <!-- also go up one level to reach these files -->
-        <a href="../aboutMe.html" class="logo">ABOUT ME</a>
         <nav class="nav-links">
-            <a href="../index.html#PROJECT">PROJECT</a>
+            <a href="../index.html#PROJECT">PROJECTS</a>
         </nav>
+        <a href="../aboutMe.html" class="logo">[ABOUT ME]</a>
     </header>
 
     <section class="project-hero" aria-label="Grand Theft ECAL header image">
         <h1 class="project-hero-title">GRAND THEFT ECAL</h1>
         <div class="project-hero-meta">
-            <p><span class="meta-label">skills :</span></p>
-            <p><span class="meta-label">tools :</span></p>
+            <p><span class="meta-label">skills : BLENDER,PHOTOSHOP, PROCREATE</span></p>
+
         </div>
-        <img class="project-hero-image" src="../MEDIAS PROJETS/JACKMCVEIGH/map.png" alt="Grand Theft ECAL header image">
+        <img class="project-hero-image" src="../MEDIAS_PROJETS/JACKMCVEIGH/LAU.pp.webp"
+            alt="Grand Theft ECAL header image">
     </section>
 
     <main class="content-section">
-        <p>Animations and story from the perspective of a character in the city of Renens, where ECAL is based.
-            These animations were then integrated into a playable game displayed across a series of CRT monitors,
-            controlled using a PS1 controller.</p>
+        <div class="project-text-block">
+            <p>
+                Created during a workshop with Jack McVeigh, this project explores animations and story from the
+                perspective of a character in the city of Renens, where ECAL is based.
+                These animations were then integrated into a playable game displayed across a series of CRT monitors,
+                controlled using a PS1 controller.
+            </p>
+        </div>
 
-        <div class="project-media">
-            <video class="project-video" autoplay muted loop playsinline style="margin-top:24px;"
+        <div class="project-media project-media-gta">
+            <video class="project-video project-media-gta-main" autoplay muted loop playsinline
                 oncontextmenu="return false;">
-                <source src="../MEDIAS PROJETS/JACKMCVEIGH/kkkk.mp4" type="video/mp4">
+                <source src="../MEDIAS_PROJETS/JACKMCVEIGH/GTE_COMPLET_SOUND%202.mp4" type="video/mp4">
                 Your browser does not support the video tag.
             </video>
-            <img src="../MEDIAS PROJETS/JACKMCVEIGH/map.png" alt="Grand Theft ECAL map image">
-            <img src="../MEDIAS PROJETS/JACKMCVEIGH/gym.png" alt="Grand Theft ECAL gym image">
-            <video class="project-video" autoplay muted loop playsinline style="margin-top:24px;"
-                oncontextmenu="return false;">
-                <source src="../MEDIAS PROJETS/JACKMCVEIGH/powerade.mp4" type="video/mp4">
-                Your browser does not support the video tag.
-            </video>
-            <!-- later, add more images here if you want -->
+
+            <div class="project-media-gta-right">
+                <div class="project-media-gta-grid">
+                    <img class="gta-top" src="../MEDIAS_PROJETS/JACKMCVEIGH/header.gta.png" alt="Grand Theft ECAL header image">
+                    <img class="gta-top" src="../MEDIAS_PROJETS/JACKMCVEIGH/Map.Laurine.converti.webp"
+                        alt="Grand Theft ECAL map image">
+
+                    <video class="project-video gta-map-video" autoplay muted loop playsinline
+                        oncontextmenu="return false;">
+                        <source src="../MEDIAS_PROJETS/JACKMCVEIGH/map.mp4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+
+                    <div class="gta-powerade-wrap">
+                        <img class="gta-powerade" src="../MEDIAS_PROJETS/JACKMCVEIGH/powerade.webp"
+                            alt="Grand Theft ECAL powerade image">
+                    </div>
+                    <img class="gta-thumb" src="../MEDIAS_PROJETS/JACKMCVEIGH/thumbgta.webp"
+                        alt="Grand Theft ECAL thumbnail">
+                </div>
+            </div>
         </div>
     </main>
 </body>
